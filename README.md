@@ -9,7 +9,7 @@ Building scalable geospatial data pipelines, forest carbon monitoring systems, 3
 ### 🛠️ Technical Stack & Core Competencies
 * **Geospatial & Remote Sensing:** GDAL/OGR · Rasterio · GeoPandas · STAC · Cloud-Optimized GeoTIFF (COG) · Google Earth Engine · QGIS / ArcGIS Pro
 * **3D Point Cloud & LiDAR:** PDAL · laspy · Open3D · Lidar360 · Individual Tree Segmentation & Canopy Metrics
-* **Data Science & GeoAI:** Python · PyTorch · Scikit-learn · Semantic Segmentation · MaxEnt · Forest AGB & Carbon Stock Modeling
+* **Data Science & GeoAI:** Python · PyTorch · Scikit-learn · Unet · LightGBM · Random Forest · Semantic Segmentation · MaxEnt · Forest AGB & Carbon Stock Modeling
 * **Backend, Database & DevOps:** SQL · PostgreSQL · PostGIS · FastAPI · Docker · Git · Linux (WSL2)
 
 ---
